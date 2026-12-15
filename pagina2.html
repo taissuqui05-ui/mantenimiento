@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mantenimiento Correctivo</title>
+    <meta charset="UTF-8">
+    <style>
+        * {margin: 0; padding: 0; box-sizing: border-box;}
+        body {
+            font-family: 'Segoe UI', 'Roboto', sans-serif;
+            background-color: #f4f4f4;
+            line-height: 1.7;
+        }
+        .banner {
+            width: 100%;
+            height: 180px;
+            background: linear-gradient(rgba(36, 113, 163, 0.85), rgba(52, 152, 219, 0.85)), 
+                        url('https://picsum.photos/id/180/1200/300') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        .banner h1 {
+            font-size: 36px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+        }
+        .contenedor {
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 35px;
+            border-radius: 14px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+        }
+        h2 {
+            color: #2471a3;
+            margin: 30px 0 12px;
+            font-size: 22px;
+            font-weight: 600;
+        }
+        p {
+            margin-bottom: 16px;
+            font-size: 16px;
+            color: #333;
+            text-align: justify;
+        }
+        .galeria-tres {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 20px 0 30px;
+        }
+        .galeria-tres img {
+            width: 230px;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+            background: #ddd;
+        }
+        .fila-actividades {
+            display: flex;
+            gap: 25px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        .lista-actividades {
+            flex: 1;
+            min-width: 300px;
+        }
+        .lista-actividades ul {
+            margin-left: 25px;
+        }
+        .lista-actividades li {
+            margin: 10px 0;
+            font-size: 16px;
+            color: #444;
+        }
+        .imagen-lado {
+            flex: 0 0 260px;
+        }
+        .imagen-lado img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+            background: #ddd;
+        }
+        .objetivo-grande {
+            background: #f0f7fc;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 35px 0 20px;
+            border-left: 5px solid #3498db;
+        }
+        .objetivo-grande h2 {
+            font-size: 26px;
+            color: #2471a3;
+            margin-top: 0;
+        }
+        .objetivo-grande p {
+            font-size: 18px;
+            font-weight: 500;
+            color: #222;
+        }
+        nav {
+            text-align: center;
+            margin: 35px 0 15px;
+        }
+        nav a {
+            display: inline-block;
+            margin: 6px 10px;
+            padding: 10px 22px;
+            background: #2980b9;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+        }
+        nav a:hover {
+            background: #1a5276;
+        }
+        footer {
+            text-align: center;
+            padding: 22px;
+            background-color: #1a5276;
+            color: white;
+            margin-top: 40px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="banner"><h1>Mantenimiento Correctivo</h1></div>
+    <div class="contenedor">
+        <h2>¿Qué es?</h2>
+        <p>El mantenimiento correctivo es el conjunto de acciones de reparación que se llevan a cabo cuando un equipo de cómputo ya ha presentado una falla o ha dejado de funcionar por completo. A diferencia del preventivo, este no se planifica con anticipación, sino que se realiza como respuesta a un problema que ya ocurrió. Es como ir al médico cuando ya estás enfermo: es necesario para recuperarte, pero siempre es mejor prevenir que curar.</p>
+        <p>Este tipo de mantenimiento puede implicar desde la reparación sencilla de un cable o conexión suelta, hasta el cambio completo de piezas importantes como el disco duro, la pantalla, la memoria o la tarjeta madre. Por lo general, suele ser más costoso y toma más tiempo que el mantenimiento preventivo, especialmente si el daño afecta componentes costosos del equipo.</p>
+
+        <div class="galeria-tres">
+            <img src="https://www.lifeder.com/wp-content/uploads/2020/10/mantenimiento-preventivo-foto-min.jpg" alt="Reparación de equipo">
+            <img src="https://szindustrial.com/wp-content/uploads/2023/01/mantenimiento-correctivo-industrial-tecnico-reparaciones-SZ-Industrial-768x402.jpg" alt="Cambio de piezas">
+            <img src="https://th.bing.com/th/id/R.417d01d16e021feeecb6a8f537a8b1bc?rik=o33m55W2OALgaA&riu=http%3a%2f%2fwww.tecsaqro.com.mx%2fwp-content%2fuploads%2f2018%2f09%2fmantenimiento_correctivo_2.jpg&ehk=O%2fCjjgE%2bfesOWLxSayx5vZ7%2fteHBtaFdUBupKwkE1ro%3d&risl=&pid=ImgRaw&r=0" alt="Reparación técnica">
+        </div>
+        
+        <h2>Actividades principales</h2>
+        <div class="fila-actividades">
+            <div class="lista-actividades">
+                <ul>
+                    <li>Diagnóstico del problema o falla del equipo</li>
+                    <li>Cambio de piezas dañadas o desgastadas</li>
+                    <li>Reparación de conexiones y cables</li>
+                    <li>Reinstalación del sistema operativo</li>
+                    <li>Recuperación de información almacenada</li>
+                    <li>Solución de errores en programas y sistemas</li>
+                </ul>
+            </div>
+           <div class="imagen-lado">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.gXa4N13EgDoZQhg_ry7fVgHaFr?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Reparación de equipo">
+            
+        </div>
+		<h2>Video sobre el Mantenimiento Correctivo</h2>
+		<p>
+         En el siguiente video podemos aprender qué es el mantenimiento correctivo,
+         por qué es importante, cuáles son sus características
+         y cómo se realiza cuando una computadora presenta fallas.
+         </p>
+          <div style="text-align: center;">
+       <a href="https://www.youtube.com/watch?v=4AtQ10iJmA8&list=PLh41Jkdg0TyZs6OLkqJgAkM80mzAfdD1x"
+   target="_blank"
+   class="boton-video">
+   ▶️ Ver video en YouTube
+</a>
+           </div>
+		   <p>
+             Este recurso audiovisual nos permite conocer cómo solucionar
+             problemas y reparar los equipos tecnológicos cuando presentan
+             daños o dejan de funcionar correctamente.
+             </p>
+		
+		
+        <div class="objetivo-grande">
+            <h2>Objetivo</h2>
+            <p>Restaurar el funcionamiento normal del equipo lo antes posible para que pueda volver a utilizarse con normalidad.</p>
+        </div>
+
+        <nav>
+           <a href="tais.html"> Inicio</a>
+		   <a href="pagina1.html">Preventivo</a>
+           <a href="pagina3.html"> Diferencias</a>
+		   <a href="pagina4.html"> Herramientas y recomendaciones</a>
+           <a href="pagina5.html"> Conclusión</a>
+            
+            
+        </nav>
+    </div>
+    <footer>Proyecto Final de Soporte Técnico | Tais Pantoja</footer>
+</body>
+</html>
