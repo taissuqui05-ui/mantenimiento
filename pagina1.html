@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mantenimiento Preventivo</title>
+    <meta charset="UTF-8">
+    <style>
+        * {margin: 0; padding: 0; box-sizing: border-box;}
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Open Sans', 'Helvetica Neue', sans-serif;
+            background-color: #f4f4f4;
+            line-height: 1.7;
+        }
+        .banner {
+            width: 100%;
+            height: 180px;
+            background: linear-gradient(rgba(26, 82, 118, 0.75), rgba(41, 128, 185, 0.75)), 
+                        url('https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=1200') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        .banner h1 {
+            font-size: 36px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+        }
+        .contenedor {
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 35px;
+            border-radius: 14px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+        }
+        h2 {
+            color: #1a5276;
+            margin: 30px 0 12px;
+            font-size: 22px;
+            font-weight: 600;
+        }
+        p {
+            margin-bottom: 16px;
+            font-size: 16px;
+            color: #333;
+            text-align: justify;
+        }
+        .galeria-tres {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 20px 0 30px;
+        }
+        .galeria-tres img {
+            width: 230px;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+        }
+        .fila-actividades {
+            display: flex;
+            gap: 25px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        .lista-actividades {
+            flex: 1;
+            min-width: 300px;
+        }
+        .lista-actividades ul {
+            margin-left: 25px;
+        }
+        .lista-actividades li {
+            margin: 10px 0;
+            font-size: 16px;
+            color: #444;
+        }
+        .imagen-lado {
+            flex: 0 0 260px;
+        }
+        .imagen-lado img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+        }
+        .objetivo-grande {
+            background: #f0f7fc;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 35px 0 20px;
+            border-left: 5px solid #2980b9;
+        }
+        .objetivo-grande h2 {
+            font-size: 26px;
+            color: #1a5276;
+            margin-top: 0;
+        }
+        .objetivo-grande p {
+            font-size: 18px;
+            font-weight: 500;
+            color: #222;
+        }
+        nav {
+            text-align: center;
+            margin: 35px 0 15px;
+        }
+        nav a {
+            display: inline-block;
+            margin: 6px 10px;
+            padding: 10px 22px;
+            background: #2980b9;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background: #1a5276;
+        }
+        footer {
+            text-align: center;
+            padding: 22px;
+            background-color: #1a5276;
+            color: white;
+            margin-top: 40px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="banner"><h1>Mantenimiento Preventivo</h1></div>
+    <div class="contenedor">
+        <h2>¿Qué es?</h2>
+        <p>El mantenimiento preventivo consiste en todas aquellas acciones y cuidados que realizamos de forma planificada y anticipada sobre un equipo de cómputo con el objetivo de evitar que falle o deje de funcionar correctamente. Es como llevar a tu vehículo al taller para el cambio de aceite o revisión periódica: no es porque ya esté dañado, sino para que siga funcionando bien por mucho más tiempo.</p>
+        <p>Este tipo de mantenimiento incluye la limpieza física interna y externa, la revisión de conexiones, la actualización de programas y el sistema operativo, así como la protección contra virus y amenazas. Su principal ventaja es que cuesta mucho menos dinero que reparar un equipo dañado y ayuda a que nuestros equipos duren más años en buen estado.</p>
+
+        <div class="galeria-tres">
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=400" alt="Limpieza de equipo">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400" alt="Cuidado del equipo">
+        </div>
+        
+        <h2>Actividades principales</h2>
+		 <p> El mantenimiento correctivo comprende diferentes actividades que permiten identificar, reparar y solucionar las fallas que presentan los equipos tecnológicos. Entre las principales actividades se encuentran:</p>
+        <div class="fila-actividades">
+            <div class="lista-actividades">
+                <ul>
+                    <li> Diagnóstico del equipo: consiste en revisar la computadora o dispositivo para identificar el origen de la falla y determinar qué componente está causando el problema.</li>
+                    <li> Reparación de componentes dañados: consiste en solucionar los problemas físicos del equipo, como daños en el teclado, pantalla, ventiladores, conectores o placa madre.</li>
+                    <li> Reemplazo de piezas: cuando un componente ya no puede repararse, se procede a sustituirlo por uno nuevo o en buen estado, como la memoria RAM, el disco duro, la fuente de alimentación o el procesador.</li>
+                    <li>Solución de problemas de software: consiste en corregir errores de los programas, aplicaciones o sistemas operativos que impiden el funcionamiento correcto del equipo.</li>
+                    <li>Reinstalación del sistema operativo: se realiza cuando el sistema presenta errores graves o daños que no pueden solucionarse mediante otros procedimientos.</li>
+                </ul>
+            </div>
+            <div class="imagen-lado">
+                <img src="https://th.bing.com/th/id/R.c76d2c5c0ac85674c581e9d90fa6781f?rik=BhHy7rjyLa7rEg&riu=http%3a%2f%2fogisa.es%2fwp-content%2fuploads%2f2023%2f05%2fPublicidad-Programatica-2023-05-24T100229.341.jpg&ehk=bxDY8kmmycYZPpXHB48sPpJmCaulWh8%2bJZohkt87VO8%3d&risl=&pid=ImgRaw&r=0" alt="Herramientas de mantenimiento">
+            </div>
+			 
+			
+        </div>
+		<p>
+        En el siguiente video podemos aprender qué es el
+        mantenimiento preventivo, por qué es importante,
+        cuáles son sus beneficios y cómo se realiza
+        correctamente en una computadora.
+    </p>
+
+    <div style="text-align: center;">
+ <a href="https://www.youtube.com/watch?v=xZXvLTylpfI"
+   target="_blank"
+   class="boton-video">
+   ▶️ Ver video en YouTube
+</a>
+</div>
+    <p>
+        Este recurso audiovisual nos ayuda a comprender
+        mejor los cuidados que necesitan los equipos
+        tecnológicos para evitar daños y prolongar su
+        vida útil.
+    </p>
+</section>
+
+        <div class="objetivo-grande">
+            <h2>Objetivo</h2>
+            <p>Prevenir daños, alargar la vida útil del equipo, ahorrar dinero y evitar la pérdida de información valiosa.</p>
+        </div>
+
+        <nav>
+            <a href="tais.html"> Inicio</a>
+            <a href="pagina2.html">Correctivo</a>
+            <a href="pagina3.html"> Comparación y Diferencias</a>
+			<a href="pagina4.html"> Herramientas y recomendaciones</a>
+            <a href="pagina5.html">Conclusión</a>
+            
+        </nav>
+    </div>
+    <footer>Proyecto Final de Soporte Técnico | Tais Pantoja</footer>
+</body>
+</html>

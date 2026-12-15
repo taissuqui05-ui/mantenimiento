@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diferencias entre Mantenimientos</title>
+    <meta charset="UTF-8">
+    <style>
+        * {margin: 0; padding: 0; box-sizing: border-box;}
+        body {
+            font-family: 'Segoe UI', 'Roboto', sans-serif;
+            background-color: #f4f4f4;
+            line-height: 1.7;
+        }
+        .banner {
+            width: 100%;
+            height: 180px;
+            background-color: #2980b9;
+            background-image: linear-gradient(rgba(26, 82, 118, 0.75), rgba(41, 128, 185, 0.75)), 
+                              url('https://picsum.photos/id/180/1200/300');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        .banner h1 {
+            font-size: 36px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+        }
+        .contenedor {
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 35px;
+            border-radius: 14px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+        }
+        h2 {
+            color: #2980b9;
+            margin: 30px 0 12px;
+            font-size: 22px;
+            font-weight: 600;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+        }
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border: 1px solid #e0e0e0;
+            font-size: 16px;
+        }
+        th {
+            background-color: #1a5276;
+            color: white;
+            font-weight: 600;
+        }
+        tr:nth-child(even) {
+            background-color: #f0f7fc;
+        }
+        p {
+            margin-bottom: 16px;
+            font-size: 16px;
+            color: #333;
+            text-align: justify;
+        }
+        .galeria-tres {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 20px 0 30px;
+        }
+        .galeria-tres img {
+            width: 230px;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+            background: #e0e0e0;
+        }
+        nav {
+            text-align: center;
+            margin: 35px 0 15px;
+        }
+        nav a {
+            display: inline-block;
+            margin: 6px 10px;
+            padding: 10px 22px;
+            background: #2980b9;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+        }
+        nav a:hover {
+            background: #1a5276;
+        }
+        footer {
+            text-align: center;
+            padding: 22px;
+            background-color: #1a5276;
+            color: white;
+            margin-top: 40px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="banner"><h1>Comparación y Diferencias</h1></div>
+    <div class="contenedor">
+        <h2>¿En qué se diferencian?</h2>
+        <p>El mantenimiento preventivo y el mantenimiento correctivo son dos estrategias importantes para cuidar nuestros equipos de cómputo, pero funcionan de manera muy diferente. El mantenimiento preventivo se realiza de forma periódica y planificada con el fin de evitar que los equipos fallen, alargando así su vida útil y garantizando un mejor rendimiento. En cambio, el mantenimiento correctivo se lleva a cabo solamente cuando el equipo ya ha presentado una avería o no funciona correctamente, con el objetivo de repararlo y devolverlo a su estado normal de funcionamiento.</p>
+        <p>La principal diferencia entre ambos radica en el momento en que se aplican y en sus costos. El preventivo requiere una pequeña inversión de tiempo y dinero de forma constante, pero ayuda a evitar gastos mayores en el futuro. El correctivo, por el contrario, suele ser más costoso y urgente, ya que una falla inesperada puede interrumpir nuestras actividades y, en algunos casos, incluso provocar la pérdida de información importante que no hemos respaldado.</p>
+        <p>Por esta razón, lo más recomendable es combinar ambos tipos de mantenimiento: darle prioridad al mantenimiento preventivo para evitar la mayoría de los problemas, y tener claro qué hacer cuando sea necesario aplicar el mantenimiento correctivo para solucionar las fallas que sí lleguen a presentarse.</p>
+
+        <div class="galeria-tres">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.qb9cnbcJZRKuF1ELB87fDwHaE4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Reparación y cuidado">
+			<img src="https://tse2.mm.bing.net/th/id/OIP.NZU4T5k2rw4FSg2IWGesJQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Reparación y cuidado">
+			<img src="https://www.fracttal.com/hubfs/Fracttal%20Website%202021/mega-post/imagenes/mantenimiento-correctivo.webp#keepProtocol" alt="Reparación y cuidado">
+        </div>
+
+        <h2>Cuadro comparativo</h2>
+        <table>
+            <tr>
+                <th>Aspecto</th>
+                <th>Mantenimiento Preventivo</th>
+                <th>Mantenimiento Correctivo</th>
+            </tr>
+            <tr>
+                <td><strong>Momento de aplicación</strong></td>
+                <td>Antes de que ocurra una falla</td>
+                <td>Cuando el equipo ya falló</td>
+            </tr>
+            <tr>
+                <td><strong>Objetivo principal</strong></td>
+                <td>Prevenir daños y evitar problemas</td>
+                <td>Reparar y restaurar el equipo</td>
+            </tr>
+            <tr>
+                <td><strong>Costo</strong></td>
+                <td>Menor y se puede planificar</td>
+                <td>Mayor y suele ser imprevisto</td>
+            </tr>
+            <tr>
+                <td><strong>Planificación</strong></td>
+                <td>Se programa con anticipación</td>
+                <td>Se realiza de emergencia</td>
+            </tr>
+            <tr>
+                <td><strong>Impacto en las actividades</strong></td>
+                <td>No interrumpe el uso del equipo</td>
+                <td>Detiene el equipo hasta repararlo</td>
+            </tr>
+        </table>
+
+        <nav>
+           <a href="tais.html">Inicio</a>
+		   <a href="pagina1.html">Preventivo</a>
+           <a href="pagina2.html">Correctivo</a>
+		   <a href="pagina4.html"> Herramientas y recomendaciones</a>
+           <a href="pagina5.html">Conclusión</a>
+        </nav>
+    </div>
+    <footer>Proyecto Final de Soporte Técnico | Tais Pantoja</footer>
+</body>
+</html>

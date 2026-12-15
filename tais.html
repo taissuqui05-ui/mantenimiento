@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mantenimiento de Equipos - Inicio</title>
+    <meta charset="UTF-8">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        .banner {
+            width: 100%;
+            height: 380px;
+            background-image: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1200');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+
+        .banner-contenido {
+            position: relative;
+            z-index: 1;
+            padding: 20px;
+        }
+
+        .institucion {
+            font-size: 18px;
+            color: #ffffff;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .banner h1 {
+            font-size: 44px;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .banner p {
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+
+        .contenedor {
+            max-width: 900px;
+            margin: -50px auto 30px;
+            background: white;
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 2;
+        }
+
+        .datos {
+            background: linear-gradient(135deg, #2980b9, #1a5276);
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        .datos h3 {
+            margin-bottom: 15px;
+            text-align: center;
+            font-size: 20px;
+        }
+
+        .datos p {
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        .navegacion {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .navegacion h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+
+        .boton {
+            display: inline-block;
+            margin: 10px;
+            padding: 15px 25px;
+            background: linear-gradient(135deg, #2980b9, #1a5276);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .boton:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(41, 128, 185, 0.4);
+        }
+
+        .boton.correctivo {
+            background: linear-gradient(135deg, #3498db, #2471a3);
+        }
+
+        .boton.correctivo:hover {
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+        }
+
+        .boton.diferencias {
+            background: linear-gradient(135deg, #5dade2, #2980b9);
+        }
+
+        .boton.diferencias:hover {
+            box-shadow: 0 5px 15px rgba(85, 170, 213, 0.4);
+        }
+
+        .boton.conclusion {
+            background: linear-gradient(135deg, #1a5276, #154360);
+        }
+
+        .boton.conclusion:hover {
+            box-shadow: 0 5px 15px rgba(26, 82, 118, 0.4);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1a5276;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="banner">
+        <div class="banner-contenido">
+            <p class="institucion">UNIDAD EDUCATIVA PARTICULAR "VOLUNTAS DEI"</p>
+            <h1>MANTENIMIENTO DE EQUIPOS DE CÓMPUTO</h1>
+            <p>Preventivo y Correctivo</p>
+        </div>
+    </div>
+
+    <div class="contenedor">
+        <div class="datos">
+            <h3>Datos Informativos</h3>
+            <p><strong>Asignatura:</strong> Soporte Técnico</p>
+            <p><strong>Curso:</strong> Tercero de Bachillerato "B"</p>
+            <p><strong>Estudiante:</strong> Tais Pantoja</p>
+			 <p><strong>Docente:</strong> Lcda.Sandy Choez</p>
+            <p><strong>Año Lectivo:</strong> 2026 - 2027</p>
+			 <p><strong>Fecha de entrega:</strong> 18-12-2026</p>
+        </div>
+
+        <div class="navegacion">
+            <h2>Explora el proyecto</h2>
+            <a href="pagina1.html" class="boton">Mantenimiento Preventivo</a>
+            <a href="pagina2.html" class="boton correctivo"> Mantenimiento Correctivo</a>
+            <br><br>
+            <a href="pagina3.html" class="boton diferencias"> Diferencias y Comparación</a>
+            <a href="pagina4.html" class="boton herramientas y recomendaciones">Herramientas y recomendaciones</a>
+			<a href="pagina5.html" class="boton conclusion">conclucion</a>
+        </div>
+    </div>
+
+    <footer>
+        Proyecto Final de Soporte Técnico | Tercero de Bachillerato
+    </footer>
+
+</body>
+</html>
